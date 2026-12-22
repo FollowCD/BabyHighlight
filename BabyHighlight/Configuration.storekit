@@ -1,0 +1,103 @@
+{
+  "identifier" : "B8A2D4F0",
+  "nonRenewingSubscriptions" : [
+
+  ],
+  "products" : [
+    {
+      "displayPrice" : "68.00",
+      "familyShareable" : true,
+      "internalID" : "6700000001",
+      "localizations" : [
+        {
+          "description" : "一次买断永久无限提纯宝宝高光并释放手机空间，零后续订阅扣费",
+          "displayName" : "终身买断早鸟版",
+          "locale" : "zh_CN"
+        },
+        {
+          "description" : "One-time purchase for unlimited baby video highlight extraction & storage cleanup",
+          "displayName" : "Lifetime Pro",
+          "locale" : "en_US"
+        }
+      ],
+      "productID" : "com.babyhighlight.pro.lifetime",
+      "referenceName" : "Lifetime Pro",
+      "type" : "NonConsumable"
+    }
+  ],
+  "settings" : {
+    "_applicationInternalID" : "6700000000",
+    "_developerTeamID" : "LOCALTEST",
+    "_failTransactionsEnabled" : false,
+    "_locale" : "zh_CN",
+    "_storefront" : "CHN",
+    "_storeKitErrors" : [
+
+    ]
+  },
+  "subscriptionGroups" : [
+    {
+      "id" : "21000001",
+      "localizations" : [
+
+      ],
+      "name" : "BabyHighlight Pro",
+      "subscriptions" : [
+        {
+          "adHocOffers" : [
+
+          ],
+          "codeOffers" : [
+
+          ],
+          "displayPrice" : "48.00",
+          "familyShareable" : true,
+          "groupNumber" : 1,
+          "internalID" : "6700000002",
+          "introductoryOffer" : null,
+          "localizations" : [
+            {
+              "description" : "全年无限使用高光提纯、连拍归并与原片冷备份",
+              "displayName" : "年度省心会员",
+              "locale" : "zh_CN"
+            }
+          ],
+          "productID" : "com.babyhighlight.pro.yearly",
+          "recurringSubscriptionPeriod" : "P1Y",
+          "referenceName" : "Yearly Pro",
+          "subscriptionGroupID" : "21000001",
+          "type" : "AutoRenewingSubscription"
+        },
+        {
+          "adHocOffers" : [
+
+          ],
+          "codeOffers" : [
+
+          ],
+          "displayPrice" : "18.00",
+          "familyShareable" : false,
+          "groupNumber" : 2,
+          "internalID" : "6700000003",
+          "introductoryOffer" : null,
+          "localizations" : [
+            {
+              "description" : "适合周末集中突击大扫除，畅享30天无限视频提纯瘦身",
+              "displayName" : "月度突击清理卡",
+              "locale" : "zh_CN"
+            }
+          ],
+          "productID" : "com.babyhighlight.pro.monthly",
+          "recurringSubscriptionPeriod" : "P1M",
+          "referenceName" : "Monthly Pass",
+          "subscriptionGroupID" : "21000001",
+          "type" : "AutoRenewingSubscription"
+        }
+      ]
+    }
+  ],
+  "version" : {
+    "major" : 3,
+    "minor" : 0
+  }
+}
